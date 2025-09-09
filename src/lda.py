@@ -58,7 +58,7 @@ class LDA(GenerativeModel):
             probs_k = []
             for i in range(len(self.K)):
                 # Compute the posterior (unnormalized) for each class
-                x_mu = X - self.mu[i]
+                x_mu = x - self.mu[i]
                 post = np.exp(-0.5 * x_mu @ inv(self.sigma) @ x_mu.T)
                 probs_k.append(post * self.priors[i])
             probs_k = np.asarray(probs_k)

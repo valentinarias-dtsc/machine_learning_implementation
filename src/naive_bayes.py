@@ -11,6 +11,7 @@ class NaiveBayes(GenerativeModel):
         Args:
             X_train (array-like): Feature matrix for training.
             y_train (array-like): Target labels for training.
+            model_type (str): Indicate wether to use Gaussian, Brenoulli or Multinomial distribution.
         """
         # Convert inputs to numpy arrays
         X = np.asarray(X_train)
